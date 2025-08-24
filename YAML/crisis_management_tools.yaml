@@ -1,0 +1,104 @@
+openapi: 3.0.3
+info:
+  title: crisis_management_tools
+  version: 1.0.0
+servers:
+  - url: https://crisis-api.emergency-systems.com/v1
+    description: Crisis Management API endpoints
+paths:
+  /classify_request:
+    post:
+      summary: Classify crisis request
+      operationId: classify_crisis_request
+      description: |-
+        Analyzes citizen requests and returns intent classification with extracted entities.
+        Supports multiple languages and emergency contexts.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                text:
+                  type: string
+                  description: The citizen's request text
+                language:
+                  type: string
+                  description: Language code (en, hi, ta, etc.)
+              required: [text]
+      responses:
+        "200":
+          description: Classification result
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  intent:
+                    type: string
+                    enum: [food_request, medical_request, shelter_request, evacuation_alert, volunteer_request, travel_safety, general_info, unknown]
+                  entities:
+                    type: object
+                  confidence:
+                    type: number
+                    
+  /log_request:
+    post:
+      summary: Log crisis request
+      operationId: log_crisis_request
+      description: Logs all citizen requests with status tracking
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                request_id:
+                  type: string
+                citizen_contact:
+                  type: string
+                request_type:
+                  type: string
+                location:
+                  type: string
+                details:
+                  type: string
+                status:
+                  type: string
+                  enum: [open, pending, completed, escalated]
+                priority:
+                  type: string
+                  enum: [low, medium, high, critical]
+                assigned_agents:
+                  type: array
+                  items:
+                    type: string
+              required: [request_id, request_type, location, status]
+      responses:
+        "200":
+          description: Request logged successfully
+
+  /get_system_status:
+    get:
+      summary: Get overall system status
+      operationId: get_system_status
+      description: Returns current system status and active operations
+      responses:
+        "200":
+          description: System status
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  active_requests:
+                    type: integer
+                  resources_available:
+                    type: object
+                  weather_status:
+                    type: string
+                  alert_level:
+                    type: string
+                    enum: [green, yellow, orange, red]

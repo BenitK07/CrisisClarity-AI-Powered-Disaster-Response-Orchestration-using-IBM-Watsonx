@@ -1,0 +1,270 @@
+# First Aid Emergency Guide
+Quick Reference for Emergency Medical Situations
+
+## EMERGENCY CONTACT NUMBERS
+National Emergency: 112
+Ambulance: 108
+Poison Control: 1066
+Fire Department: 101
+Police: 100
+
+## PRIMARY ASSESSMENT (ABC Method)
+A - AIRWAY: Check if breathing passage is clear
+B - BREATHING: Look, listen, feel for breathing
+C - CIRCULATION: Check for pulse and severe bleeding
+
+## LIFE-THREATENING CONDITIONS
+
+### SEVERE BLEEDING
+**Signs:** Heavy blood loss, shock symptoms, weakness
+**Action:**
+1. Apply direct pressure with clean cloth/bandage
+2. Elevate injured area above heart if possible
+3. Do NOT remove objects embedded in wound
+4. Add more bandages if blood soaks through
+5. Apply pressure point if bleeding continues
+6. Call for immediate medical help
+**DO NOT:** Remove tourniquets once applied
+
+### CHOKING (Conscious Adult)
+**Signs:** Cannot speak, breathe, or cough effectively
+**Action:**
+1. Stand behind person, wrap arms around waist
+2. Make fist with one hand, place thumb side against stomach
+3. Grasp fist with other hand, thrust inward and upward
+4. Give 5 back blows between shoulder blades
+5. Repeat until object is expelled or person unconscious
+**For Unconscious:** Begin CPR immediately
+
+### BURNS
+**First Degree (Red, painful):**
+1. Cool with cold water for 10-15 minutes
+2. Cover with sterile gauze
+3. Give pain relief medication
+4. Keep person hydrated
+
+**Second Degree (Blisters, severe pain):**
+1. Cool with cold water - DO NOT use ice
+2. Cover with loose, sterile bandage
+3. Do NOT break blisters
+4. Seek medical attention
+5. Watch for signs of shock
+
+**Third Degree (White/charred, little pain):**
+1. Call emergency services immediately
+2. Cover with clean, dry cloth
+3. Do NOT remove burned clothing
+4. Do NOT apply water, ice, or ointments
+5. Treat for shock
+6. Monitor breathing
+
+### FRACTURES
+**Open Fracture (Bone visible):**
+1. Control bleeding without pushing bone back
+2. Cover wound with sterile dressing
+3. Immobilize above and below fracture
+4. Do NOT move person unless in immediate danger
+5. Call emergency services
+
+**Closed Fracture:**
+1. Immobilize injured area
+2. Support with splints or slings
+3. Apply ice wrapped in cloth (not directly)
+4. Check circulation below injury
+5. Seek medical attention
+
+### UNCONSCIOUSNESS
+**Assessment:**
+1. Check responsiveness - tap shoulders, shout
+2. Call for help immediately
+3. Check breathing and pulse
+4. Place in recovery position if breathing
+5. Begin CPR if not breathing
+6. Monitor until help arrives
+
+**Recovery Position:**
+1. Kneel beside person
+2. Place arm nearest you at right angle
+3. Bring far arm across chest, hold against cheek
+4. Lift far leg at knee
+5. Roll person toward you
+6. Tilt head back to keep airway open
+
+### CHEST PAIN (Possible Heart Attack)
+**Signs:** Chest pressure, arm/jaw pain, shortness of breath, nausea
+**Action:**
+1. Call emergency services immediately
+2. Help person sit comfortably
+3. Loosen tight clothing
+4. If prescribed, help with nitroglycerin
+5. Give aspirin if not allergic (chew, don't swallow whole)
+6. Be prepared to perform CPR
+7. Stay with person until help arrives
+
+### BREATHING DIFFICULTIES
+**Asthma Attack:**
+1. Help person sit upright, leaning forward
+2. Loosen tight clothing
+3. Help with prescribed inhaler
+4. Stay calm, encourage slow breathing
+5. Call emergency services if severe
+
+**Allergic Reaction (Anaphylaxis):**
+1. Call emergency services immediately
+2. Help with epinephrine auto-injector if available
+3. Have person lie down with legs elevated
+4. Monitor breathing and consciousness
+5. Be prepared for CPR
+
+### POISONING
+**Ingested Poison:**
+1. Call Poison Control Center (1066)
+2. Do NOT induce vomiting unless told
+3. Save poison container/label
+4. Give water or milk only if instructed
+5. Get to hospital immediately
+
+**Inhaled Poison:**
+1. Get person to fresh air immediately
+2. Call emergency services
+3. Loosen clothing around neck
+4. Monitor breathing
+5. Be prepared for rescue breathing
+
+### SHOCK
+**Signs:** Pale, cool, clammy skin; rapid pulse; confusion
+**Action:**
+1. Lay person down, elevate legs 12 inches
+2. Keep warm with blankets
+3. Do NOT give food or water
+4. Monitor breathing and pulse
+5. Reassure and keep calm
+6. Get medical help immediately
+
+### SEIZURES
+**During Seizure:**
+1. Protect from injury - clear area
+2. Do NOT restrain or put anything in mouth
+3. Time the seizure
+4. Place soft object under head
+5. Turn to side if vomiting occurs
+
+**After Seizure:**
+1. Check for injuries
+2. Place in recovery position
+3. Stay until fully conscious
+4. Call emergency services if:
+   - First seizure
+   - Lasts over 5 minutes
+   - Injury occurred
+   - Difficulty breathing
+
+### DIABETIC EMERGENCIES
+**Low Blood Sugar (Hypoglycemia):**
+Signs: Confusion, shakiness, sweating, weakness
+1. Give sugar immediately (juice, candy, glucose tablets)
+2. Have person sit or lie down
+3. Recheck in 15 minutes
+4. Give more sugar if needed
+5. Get medical help if no improvement
+
+**High Blood Sugar (Hyperglycemia):**
+Signs: Excessive thirst, frequent urination, nausea
+1. Get medical attention immediately
+2. Give water if conscious
+3. Do NOT give insulin unless prescribed
+4. Monitor for unconsciousness
+
+## HEAT-RELATED EMERGENCIES
+
+### Heat Exhaustion
+**Signs:** Heavy sweating, weakness, nausea, headache
+**Action:**
+1. Move to cool area immediately
+2. Remove excess clothing
+3. Apply cool, wet cloths to skin
+4. Give cool water to drink
+5. Fan if possible
+6. Monitor for heat stroke
+
+### Heat Stroke
+**Signs:** High body temperature, hot/dry skin, confusion, rapid pulse
+**Action:**
+1. Call emergency services immediately
+2. Cool person rapidly with ice packs
+3. Apply to neck, armpits, groin
+4. Do NOT give fluids
+5. Monitor breathing and consciousness
+
+## WOUND CARE
+
+### Clean Wounds
+1. Wash hands thoroughly
+2. Stop bleeding with direct pressure
+3. Clean wound with clean water
+4. Apply antibiotic ointment if available
+5. Cover with sterile bandage
+6. Change dressing daily
+
+### Puncture Wounds
+1. Do NOT remove embedded objects
+2. Control bleeding around object
+3. Stabilize object with bandages
+4. Seek immediate medical attention
+5. Watch for signs of infection
+
+### Eye Injuries
+1. Do NOT rub or apply pressure
+2. Cover both eyes with soft bandages
+3. For chemicals: flush with water for 20 minutes
+4. For embedded objects: bandage around object
+5. Get immediate medical attention
+
+## MEDICATION ADMINISTRATION
+**Only if person is conscious and requests help:**
+- Nitroglycerin for chest pain (under tongue)
+- Inhaler for asthma (shake, exhale, inhale deeply)
+- Epinephrine auto-injector for severe allergy
+- Insulin only if person can self-administer
+
+## WHEN TO CALL EMERGENCY SERVICES
+- Unconsciousness
+- Severe bleeding
+- Difficulty breathing
+- Chest pain
+- Severe burns
+- Suspected spinal injury
+- Poisoning
+- Severe allergic reaction
+- Any life-threatening situation
+
+## WHAT TO TELL EMERGENCY DISPATCHER
+1. Your location (address/landmarks)
+2. Phone number you're calling from
+3. What happened
+4. Number of people injured
+5. Condition of injured person(s)
+6. First aid being provided
+7. Any dangers present
+
+## FIRST AID KIT ESSENTIALS
+- Sterile gauze pads (various sizes)
+- Adhesive bandages
+- Medical tape
+- Triangular bandages
+- Elastic bandages
+- Antiseptic wipes
+- Antibiotic ointment
+- Pain relievers
+- Thermometer
+- Disposable gloves
+- Scissors
+- Tweezers
+- Emergency contact numbers
+
+## REMEMBER
+- Stay calm and think clearly
+- Your safety comes first
+- Get professional help quickly
+- Provide comfort and reassurance
+- Never give up - continue care until help arrives

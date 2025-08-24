@@ -1,0 +1,479 @@
+CRISIS REQUEST CLASSIFICATION GUIDE
+=====================================
+
+VERSION: 1.2
+LAST UPDATED: 2024-08-16
+PURPOSE: Guide for AI agents to classify and route citizen crisis requests
+
+TABLE OF CONTENTS
+-----------------
+1. Classification Categories
+2. Entity Extraction Patterns
+3. Multilingual Recognition
+4. Routing Rules
+5. Priority Matrix
+6. Special Handling Cases
+7. Example Classifications
+
+=====================================
+
+1. CLASSIFICATION CATEGORIES
+============================
+
+PRIMARY CATEGORIES:
+------------------
+
+FOOD_REQUEST
+- Keywords: food, hungry, meal, eating, starving, nutrition, ration, packet
+- Hindi: भोजन (bhojan), खाना (khana), भूखा (bhookha), राशन (ration)
+- Tamil: உணவு (unavu), சாப்பாடு (saappaadu), பசி (pasi)
+- Context: Requests for food assistance, meal distribution, nutrition support
+- Priority: Medium-High (Critical if >50 people or children involved)
+
+MEDICAL_REQUEST
+- Keywords: medical, doctor, hospital, medicine, sick, injured, pain, emergency
+- Hindi: चिकित्सा (chikitsa), डॉक्टर (doctor), अस्पताल (aspatal), दवा (dawa)
+- Tamil: மருத்துவம் (maruththuvam), மருந்து (marundhu), வைத்தியர் (vaiththiyar)
+- Context: Medical emergencies, healthcare needs, medication requests
+- Priority: High-Critical (Always prioritize life-threatening conditions)
+
+SHELTER_REQUEST  
+- Keywords: shelter, house, roof, homeless, stay, accommodation, building
+- Hindi: आश्रय (aashray), घर (ghar), छत (chhat), ठहरना (theharna)
+- Tamil: தங்குமிடம் (thangumidam), வீடு (veedu), குடிசை (kudisai)
+- Context: Housing assistance, temporary shelter, accommodation needs
+- Priority: Medium-High (Critical in severe weather or for vulnerable populations)
+
+EVACUATION_ALERT
+- Keywords: evacuate, leave, danger, unsafe, warning, alert, emergency
+- Hindi: निकासी (nikaasi), खतरा (khatra), चेतावनी (chetavani), असुरक्षित (asurakshit)
+- Tamil: வெளியேற்றம் (veliyetram), ஆபத்து (aapaththu), எச்சரிக்கை (echarikkai)
+- Context: Evacuation orders, safety warnings, danger alerts
+- Priority: CRITICAL (Requires immediate human oversight and mass communication)
+
+VOLUNTEER_REQUEST
+- Keywords: volunteer, help, support, assist, work, contribute, serve
+- Hindi: स्वयंसेवक (swayamsevak), सहायता (sahayata), मदद (madad), सेवा (seva)
+- Tamil: தன்னார்வலர் (thannarvallar), உதவி (udavi), சேவை (sevai)
+- Context: Volunteer recruitment, task assignments, community support
+- Priority: Medium (Important for sustained operations)
+
+TRAVEL_SAFETY
+- Keywords: travel, road, route, safe, traffic, blocked, flooded, path
+- Hindi: यात्रा (yatra), रास्ता (raasta), सुरक्षित (surakshit), बाढ़ (baadh)
+- Tamil: பயணம் (payanam), வழி (vazhi), பாதுகாப்பு (paadhukaappu), வெள்ளம் (vellam)
+- Context: Travel safety inquiries, route information, road conditions
+- Priority: Medium (High during active disasters affecting transportation)
+
+GENERAL_INFO
+- Keywords: information, status, update, news, situation, condition, what, how
+- Hindi: जानकारी (jaankari), स्थिति (sthiti), समाचार (samachar), हाल (haal)
+- Tamil: தகவல் (thagaval), நிலைமை (nilaimai), செய்தி (seithi)
+- Context: General information requests, status updates, situational awareness
+- Priority: Low-Medium (Important for public information management)
+
+UNKNOWN
+- Context: Requests that don't clearly match other categories
+- Action: Route to AskHelp agent for clarification
+- Priority: Medium (Requires human interpretation)
+
+=====================================
+
+2. ENTITY EXTRACTION PATTERNS
+==============================
+
+LOCATION ENTITIES:
+-----------------
+Patterns to identify:
+- Street addresses: "123 Main Street", "456 Park Avenue"
+- Area names: "Central District", "North Zone", "Riverside Area"
+- Landmarks: "near City Hospital", "behind School Complex"
+- Coordinates: GPS coordinates, lat/long references
+- Descriptive locations: "flooded area near bridge", "collapsed building on Main St"
+
+Hindi Location Patterns:
+- "के पास" (ke paas) = near
+- "में" (mein) = in/at
+- "के सामने" (ke saamne) = in front of
+- "के पीछे" (ke peeche) = behind
+
+Tamil Location Patterns:
+- "அருகில்" (arugil) = near
+- "இல்" (il) = in/at
+- "முன்" (mun) = front
+- "பின்" (pin) = behind
+
+QUANTITY ENTITIES:
+-----------------
+Numbers and quantities:
+- People count: "50 people", "100 families", "20 children"
+- Supply quantities: "200 food packets", "500 water bottles"
+- Time references: "immediately", "within 2 hours", "tomorrow morning"
+
+Quantity Keywords:
+- English: people, families, children, packets, bottles, bags, boxes
+- Hindi: लोग (log), परिवार (parivar), बच्चे (bachche), पैकेट (packet)
+- Tamil: நபர்கள் (nabarkal), குடும்பங்கள் (kudumbangal), குழந்தைகள் (kuzhandhaigal)
+
+URGENCY ENTITIES:
+----------------
+Urgency indicators:
+- CRITICAL: "immediately", "emergency", "urgent", "life threatening"
+- HIGH: "soon", "today", "ASAP", "priority"
+- MEDIUM: "tomorrow", "this week", "when possible"
+- LOW: "eventually", "no rush", "convenience"
+
+Hindi Urgency:
+- तत्काल (tatkal) = immediate
+- जल्दी (jaldi) = quickly
+- आपातकाल (aapatkaal) = emergency
+
+Tamil Urgency:
+- உடனடியாக (udanadiyaaga) = immediately
+- விரைவாக (viraivaga) = quickly
+- அவசரம் (avasaram) = urgent
+
+CONTACT ENTITIES:
+----------------
+Contact information patterns:
+- Phone numbers: Various formats (+91-XXXXXXXXXX, XXXXXXXXXX)
+- Names: "Contact John Smith", "Ask for Dr. Patel"
+- Roles: "shelter coordinator", "team leader", "medical officer"
+
+=====================================
+
+3. MULTILINGUAL RECOGNITION
+============================
+
+LANGUAGE DETECTION:
+------------------
+Auto-detect language based on:
+- Script: Devanagari (Hindi), Tamil script, Latin (English)
+- Common words frequency
+- Language-specific particles and grammar patterns
+
+TRANSLATION PRIORITIES:
+----------------------
+1. Safety-critical information (evacuation, medical emergencies)
+2. Resource availability updates
+3. General information requests
+4. Administrative communications
+
+MIXED LANGUAGE HANDLING:
+-----------------------
+- Many users mix languages in single requests
+- Extract meaning from all language components
+- Respond in user's primary language (most frequently used in request)
+- Include key information in all relevant languages for safety
+
+CULTURAL CONTEXT:
+----------------
+Hindi Context Clues:
+- Formal vs informal speech patterns (aap vs tum)
+- Regional variations (different Hindi dialects)
+- Common honorifics (ji, sahib, madam)
+
+Tamil Context Clues:
+- Formal vs informal verb endings
+- Regional variations (different Tamil dialects)
+- Common respectful terms (sir, madam equivalents)
+
+=====================================
+
+4. ROUTING RULES
+================
+
+DECISION TREE:
+--------------
+
+IF request_type == "FOOD_REQUEST":
+    IF quantity > 50 OR contains "children" OR urgency == "CRITICAL":
+        → Route to SupplyChain (High Priority)
+        → Notify VolunteerCoord for delivery team
+        → Update EmergencyComms for confirmation
+    ELSE:
+        → Route to SupplyChain (Normal Priority)
+        → Send acknowledgment via EmergencyComms
+
+IF request_type == "MEDICAL_REQUEST":
+    IF contains life_threatening_keywords OR urgency == "CRITICAL":
+        → Route to ResourceFinder (Hospital search)
+        → Notify RoutePlanner for ambulance route
+        → Alert EmergencyComms for coordination
+        → Log as CRITICAL priority
+    ELSE:
+        → Route to ResourceFinder (Clinic search)
+        → Provide basic medical guidance via ReliefInfo
+
+IF request_type == "SHELTER_REQUEST":
+    IF weather_emergency OR vulnerable_population OR quantity > 20:
+        → Route to ResourceFinder (High Priority)
+        → Check LiveData for weather conditions
+        → Coordinate with VolunteerCoord if transport needed
+    ELSE:
+        → Route to ResourceFinder (Normal Priority)
+
+IF request_type == "EVACUATION_ALERT":
+    → PAUSE for human admin approval
+    → If approved: Route to EmergencyComms (Mass Alert)
+    → Notify all relevant agents
+    → Activate evacuation protocols
+
+IF request_type == "VOLUNTEER_REQUEST":
+    → Route to VolunteerCoord
+    → Log volunteer availability/needs
+
+IF request_type == "TRAVEL_SAFETY":
+    → Route to LiveData (Weather/hazard check)
+    → Route to RoutePlanner (Safe routes)
+    → Provide safety guidance via ReliefInfo
+
+IF request_type == "GENERAL_INFO":
+    → Route to ReliefInfo (Knowledge base search)
+    → If no answer found, route to human operator
+
+IF request_type == "UNKNOWN":
+    → Route to AskHelp (Clarification needed)
+    → Log for pattern analysis and system improvement
+
+MULTI-AGENT COORDINATION:
+------------------------
+Some requests require multiple agents:
+
+Complex Emergency Example:
+"Hospital flooding, need to evacuate 50 patients"
+→ ResourceFinder (Find hospitals with capacity)
+→ LiveData (Check weather/flood status)
+→ RoutePlanner (Safe ambulance routes)
+→ VolunteerCoord (Medical volunteers needed)
+→ EmergencyComms (Coordination messages)
+→ SupplyChain (Medical equipment if needed)
+
+=====================================
+
+5. PRIORITY MATRIX
+==================
+
+CRITICAL PRIORITY (Response: < 5 minutes):
+- Life-threatening medical emergencies
+- Evacuation orders
+- Structural collapse with trapped persons
+- Mass casualty events
+- Hazardous material incidents
+
+HIGH PRIORITY (Response: < 30 minutes):
+- Medical emergencies (non-life threatening)
+- Large group food/shelter requests (>50 people)
+- Vulnerable population assistance (elderly, disabled, children)
+- Infrastructure damage affecting safety
+- Volunteer requests for critical operations
+
+MEDIUM PRIORITY (Response: < 2 hours):
+- Individual/family food requests
+- Individual/family shelter requests
+- Non-emergency medical needs
+- General safety information requests
+- Route/travel safety inquiries
+
+LOW PRIORITY (Response: < 4 hours):
+- General information requests
+- Administrative inquiries
+- Non-urgent volunteer coordination
+- Resource status updates
+- Documentation requests
+
+PRIORITY MODIFIERS:
+------------------
+Increase priority if:
+- Children or elderly involved
+- Weather conditions deteriorating
+- Large numbers affected (>20 people)
+- Remote/isolated locations
+- Previous requests from same location
+
+Decrease priority if:
+- Duplicate requests already processed
+- Resources already deployed to area
+- Non-emergency during active crisis response
+- Administrative/informational only
+
+=====================================
+
+6. SPECIAL HANDLING CASES
+==========================
+
+CHILDREN IN DISTRESS:
+--------------------
+Trigger words: child, baby, kid, school, playground, minor
+- Immediate escalation to human oversight
+- Multi-agency coordination (police, child services, medical)
+- Special communication protocols (gentle, reassuring language)
+- Priority resource allocation
+
+MENTAL HEALTH CRISIS:
+--------------------
+Trigger words: suicide, depression, can't cope, hopeless, end it all
+- Immediate routing to mental health crisis team
+- Never handle solely through AI - human counselor required
+- Maintain continuous contact until professional help arrives
+- Follow up required
+
+VIOLENCE/SECURITY THREATS:
+-------------------------
+Trigger words: attack, violence, threat, weapon, dangerous person
+- Immediate law enforcement notification
+- Do not engage in prolonged conversation
+- Route to police/security immediately
+- Document but don't investigate independently
+
+MASS CASUALTY EVENTS:
+--------------------
+Indicators: Multiple injuries, large numbers, explosion, collapse, accident
+- Activate Incident Command System
+- Multi-agency response coordination
+- Mass casualty protocols
+- Media coordination requirements
+
+HAZARDOUS MATERIALS:
+-------------------
+Keywords: chemical, gas, spill, toxic, contamination, can't breathe
+- Immediate evacuation consideration
+- Specialized hazmat team notification
+- Air quality monitoring
+- Decontamination procedures
+
+=====================================
+
+7. EXAMPLE CLASSIFICATIONS
+==========================
+
+EXAMPLE 1:
+----------
+INPUT: "मुझे तत्काल भोजन की आवश्यकता है। मैं शेल्टर बी में हूं और 50 लोगों के लिए खाना चाहिए।"
+LANGUAGE: Hindi
+TRANSLATION: "I urgently need food. I'm at Shelter B and need food for 50 people."
+CLASSIFICATION: FOOD_REQUEST
+ENTITIES: 
+- Location: "Shelter B"
+- Quantity: 50 people
+- Urgency: तत्काल (immediate)
+PRIORITY: HIGH
+ROUTING: SupplyChain → VolunteerCoord → EmergencyComms
+
+EXAMPLE 2:
+----------
+INPUT: "There's a medical emergency at City Hospital. 10 injured people need evacuation."
+LANGUAGE: English
+CLASSIFICATION: MEDICAL_REQUEST + EVACUATION_ALERT
+ENTITIES:
+- Location: "City Hospital"
+- Quantity: 10 injured people
+- Urgency: Emergency
+PRIORITY: CRITICAL
+ROUTING: ResourceFinder + RoutePlanner + VolunteerCoord + EmergencyComms + Human Override
+
+EXAMPLE 3:
+----------
+INPUT: "என் குழந்தைக்கு காய்ச்சல். மருத்துவர் தேவை."
+LANGUAGE: Tamil
+TRANSLATION: "My child has fever. Need doctor."
+CLASSIFICATION: MEDICAL_REQUEST
+ENTITIES:
+- Patient: Child (special handling required)
+- Condition: Fever
+- Need: Doctor
+PRIORITY: HIGH (child involved)
+ROUTING: ResourceFinder (pediatric care) → ReliefInfo (fever guidance)
+
+EXAMPLE 4:
+----------
+INPUT: "Is it safe to travel from North District to evacuation center?"
+LANGUAGE: English
+CLASSIFICATION: TRAVEL_SAFETY
+ENTITIES:
+- From: "North District"
+- To: "evacuation center"
+- Query: safety assessment
+PRIORITY: MEDIUM-HIGH (evacuation related)
+ROUTING: LiveData → RoutePlanner → ReliefInfo
+
+EXAMPLE 5:
+----------
+INPUT: "I want to volunteer. I'm a doctor and can help with medical emergencies."
+LANGUAGE: English
+CLASSIFICATION: VOLUNTEER_REQUEST
+ENTITIES:
+- Skills: Medical doctor
+- Availability: Emergency response
+- Intent: Volunteer registration
+PRIORITY: MEDIUM-HIGH (medical skills valuable)
+ROUTING: VolunteerCoord
+
+EXAMPLE 6:
+----------
+INPUT: "बाढ़ का पानी घर में घुस गया है। क्या करें?"
+LANGUAGE: Hindi
+TRANSLATION: "Flood water has entered the house. What should we do?"
+CLASSIFICATION: GENERAL_INFO + potential EVACUATION_ALERT
+ENTITIES:
+- Situation: Flood water in house
+- Location: Implied (current residence)
+- Need: Instructions/guidance
+PRIORITY: HIGH (immediate danger possible)
+ROUTING: ReliefInfo (flood safety) + LiveData (flood levels) + possible evacuation assessment
+
+=====================================
+
+ERROR HANDLING AND EDGE CASES
+==============================
+
+INCOMPLETE INFORMATION:
+- Missing location → Route to AskHelp for clarification
+- Unclear quantity → Estimate conservatively and confirm
+- Ambiguous urgency → Default to higher priority, clarify later
+
+CONTRADICTORY INFORMATION:
+- Multiple request types in single message → Address all relevant types
+- Conflicting urgency indicators → Use highest indicated priority
+- Mixed languages with different meanings → Seek clarification
+
+SYSTEM LIMITATIONS:
+- Unknown languages → Route to human translator
+- Cultural references not in database → Route to local cultural liaison
+- Technical terminology → Route to appropriate specialist
+
+QUALITY ASSURANCE:
+- All CRITICAL classifications require human confirmation
+- Random sampling of classifications for accuracy checking
+- Continuous learning from misclassification patterns
+- Regular update of keyword databases and patterns
+
+=====================================
+
+MAINTENANCE AND UPDATES
+========================
+
+MONTHLY REVIEWS:
+- Analyze classification accuracy rates
+- Update keyword databases with new terms
+- Review routing effectiveness
+- Add new multilingual patterns
+
+AFTER MAJOR INCIDENTS:
+- Review all classifications from incident
+- Identify improvement opportunities
+- Update procedures based on lessons learned
+- Add new scenarios to training database
+
+COMMUNITY FEEDBACK:
+- Incorporate feedback on cultural sensitivity
+- Add regional language variations
+- Update local context understanding
+- Improve service delivery based on community input
+
+=====================================
+END OF CLASSIFICATION GUIDE
+Last Updated: 2024-08-16
+Next Review Date: 2024-09-16
+Contact: classification.team@emergency.systems
+====================================

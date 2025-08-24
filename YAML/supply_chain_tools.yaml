@@ -1,0 +1,92 @@
+openapi: 3.0.3
+info:
+  title: supply_chain_tools
+  version: 1.0.0
+servers:
+  - url: https://supply-chain.emergency-systems.com/v1
+paths:
+  /check_inventory:
+    get:
+      summary: Check current inventory levels
+      operationId: check_current_inventory
+      description: Retrieves current stock levels across all distribution centers
+      parameters:
+        - name: item_category
+          in: query
+          schema:
+            type: string
+            enum: [food, water, medical, shelter_supplies, hygiene, clothing]
+        - name: location
+          in: query
+          schema:
+            type: string
+        - name: urgency_filter
+          in: query
+          schema:
+            type: string
+            enum: [critical_shortage, low_stock, adequate, surplus]
+      responses:
+        "200":
+          description: Current inventory status
+          
+  /reserve_supplies:
+    post:
+      summary: Reserve supplies for allocation
+      operationId: reserve_emergency_supplies
+      description: Reserves specific quantities of supplies for confirmed distributions
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                request_id:
+                  type: string
+                items:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      item_id:
+                        type: string
+                      quantity:
+                        type: integer
+                      priority:
+                        type: string
+                        enum: [critical, high, medium, low]
+                delivery_location:
+                  type: string
+                requested_delivery_time:
+                  type: string
+                  format: date-time
+      responses:
+        "200":
+          description: Supplies reserved successfully
+          
+  /schedule_delivery:
+    post:
+      summary: Schedule supply delivery
+      operationId: schedule_supply_delivery
+      description: Arranges delivery logistics for reserved supplies
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                reservation_id:
+                  type: string
+                delivery_address:
+                  type: string
+                delivery_contact:
+                  type: string
+                special_instructions:
+                  type: string
+                transport_type:
+                  type: string
+                  enum: [truck, helicopter, boat, walking_team]
+      responses:
+        "200":
+          description: Delivery scheduled successfully

@@ -1,0 +1,104 @@
+openapi: 3.0.3
+info:
+  title: emergency_communications_tools
+  version: 1.0.0
+servers:
+  - url: https://emergency-comms.emergency-systems.com/v1
+paths:
+  /send_mass_alert:
+    post:
+      summary: Send mass emergency alert
+      operationId: send_mass_emergency_alert
+      description: Broadcasts emergency alerts to targeted populations via multiple channels
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                message_content:
+                  type: object
+                  properties:
+                    english:
+                      type: string
+                    hindi:
+                      type: string
+                    tamil:
+                      type: string
+                    other_languages:
+                      type: object
+                alert_type:
+                  type: string
+                  enum: [evacuation, weather_warning, safety_instruction, resource_update, all_clear]
+                target_areas:
+                  type: array
+                  items:
+                    type: string
+                channels:
+                  type: array
+                  items:
+                    type: string
+                    enum: [sms, whatsapp, voice_call, app_notification, social_media, radio, tv]
+                priority_level:
+                  type: string
+                  enum: [critical, high, medium, low]
+                expiration_time:
+                  type: string
+                  format: date-time
+              required: [message_content, alert_type, target_areas, channels, priority_level]
+      responses:
+        "200":
+          description: Mass alert sent successfully
+          
+  /send_individual_message:
+    post:
+      summary: Send individual message
+      operationId: send_individual_message
+      description: Sends personalized messages to specific individuals or families
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                recipient_contact:
+                  type: string
+                message:
+                  type: string
+                preferred_language:
+                  type: string
+                  enum: [english, hindi, tamil, auto_detect]
+                message_type:
+                  type: string
+                  enum: [confirmation, status_update, instruction, request_response]
+                delivery_method:
+                  type: string
+                  enum: [sms, whatsapp, voice_call]
+                include_location_info:
+                  type: boolean
+                  default: false
+      responses:
+        "200":
+          description: Individual message sent successfully
+          
+  /verify_delivery_status:
+    get:
+      summary: Check message delivery status
+      operationId: check_message_delivery
+      description: Verifies delivery status of sent messages and provides delivery reports
+      parameters:
+        - name: message_id
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: detailed_report
+          in: query
+          schema:
+            type: boolean
+            default: false
+      responses:
+        "200":
+          description: Message delivery status report

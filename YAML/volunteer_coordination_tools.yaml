@@ -1,0 +1,115 @@
+openapi: 3.0.3
+info:
+  title: volunteer_coordination_tools
+  version: 1.0.0
+servers:
+  - url: https://volunteer-coord.emergency-systems.com/v1
+paths:
+  /register_volunteer:
+    post:
+      summary: Register new volunteer
+      operationId: register_new_volunteer
+      description: Processes volunteer registration with skills and availability information
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                contact_info:
+                  type: string
+                location:
+                  type: string
+                skills:
+                  type: array
+                  items:
+                    type: string
+                    enum: [medical, search_rescue, logistics, translation, technical, administrative, driving, cooking]
+                availability:
+                  type: object
+                  properties:
+                    days_available:
+                      type: array
+                      items:
+                        type: string
+                    hours_per_day:
+                      type: integer
+                    start_date:
+                      type: string
+                      format: date
+                    end_date:
+                      type: string
+                      format: date
+                certifications:
+                  type: array
+                  items:
+                    type: string
+                emergency_contact:
+                  type: string
+              required: [name, contact_info, location, skills, availability]
+      responses:
+        "200":
+          description: Volunteer registered successfully
+          
+  /assign_tasks:
+    post:
+      summary: Assign tasks to volunteers
+      operationId: assign_volunteer_tasks
+      description: Matches available volunteers with specific tasks based on skills and location
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                task_id:
+                  type: string
+                task_type:
+                  type: string
+                  enum: [distribution, search_rescue, medical_support, translation, logistics, administrative]
+                location:
+                  type: string
+                required_skills:
+                  type: array
+                  items:
+                    type: string
+                volunteer_count_needed:
+                  type: integer
+                duration_hours:
+                  type: integer
+                priority_level:
+                  type: string
+                  enum: [critical, high, medium, low]
+                start_time:
+                  type: string
+                  format: date-time
+      responses:
+        "200":
+          description: Tasks assigned to available volunteers
+          
+  /get_volunteer_status:
+    get:
+      summary: Get volunteer availability status
+      operationId: get_volunteer_status
+      description: Checks current status and availability of registered volunteers
+      parameters:
+        - name: skill_filter
+          in: query
+          schema:
+            type: string
+        - name: location_radius_km
+          in: query
+          schema:
+            type: number
+        - name: availability_status
+          in: query
+          schema:
+            type: string
+            enum: [available, assigned, break, unavailable]
+      responses:
+        "200":
+          description: Volunteer status and availability information

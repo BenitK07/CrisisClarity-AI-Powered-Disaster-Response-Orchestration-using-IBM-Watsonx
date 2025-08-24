@@ -1,0 +1,60 @@
+openapi: 3.0.3
+info:
+  title: citizen_request_tools
+  version: 1.0.0
+servers:
+  - url: https://citizen-interface.emergency-systems.com/v1
+paths:
+  /collect_request:
+    post:
+      summary: Collect citizen request
+      operationId: collect_citizen_request
+      description: Processes incoming citizen requests with validation and formatting
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                citizen_name:
+                  type: string
+                contact_info:
+                  type: string
+                location:
+                  type: string
+                request_type:
+                  type: string
+                urgency:
+                  type: string
+                details:
+                  type: string
+                language_preference:
+                  type: string
+      responses:
+        "200":
+          description: Request collected and validated
+
+  /send_acknowledgment:
+    post:
+      summary: Send acknowledgment to citizen
+      operationId: send_citizen_acknowledgment
+      description: Sends confirmation message to citizen with request ID and next steps
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                request_id:
+                  type: string
+                contact_info:
+                  type: string
+                message:
+                  type: string
+                language:
+                  type: string
+      responses:
+        "200":
+          description: Acknowledgment sent successfully

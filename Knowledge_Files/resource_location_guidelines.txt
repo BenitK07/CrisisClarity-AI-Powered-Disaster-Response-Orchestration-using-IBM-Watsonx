@@ -1,0 +1,130 @@
+# Resource Location Guidelines
+
+## Facility Recommendation Protocols
+
+### Priority Matrix for Resource Selection
+1. **Critical Situations (Life-threatening)**
+   - Distance: Maximum 5km radius
+   - Capacity: Must have immediate availability
+   - Services: Emergency/trauma capabilities required
+   - Response time: Under 10 minutes
+
+2. **High Priority (Urgent medical/shelter)**
+   - Distance: Maximum 15km radius
+   - Capacity: Minimum 10% availability
+   - Services: Specialized care if needed
+   - Response time: Under 30 minutes
+
+3. **Medium Priority (General assistance)**
+   - Distance: Maximum 25km radius
+   - Capacity: Any availability
+   - Services: Basic services acceptable
+   - Response time: Under 2 hours
+
+4. **Low Priority (Information/planning)**
+   - Distance: No strict limit
+   - Capacity: Future availability acceptable
+   - Services: Any appropriate service
+   - Response time: Within 24 hours
+
+### Proximity Calculation Methods
+- Use haversine formula for accurate distance calculation
+- Consider traffic conditions and road accessibility
+- Factor in transportation mode (walking, vehicle, emergency transport)
+- Include elevation changes for mountainous areas
+- Account for weather-related travel delays
+
+### Special Needs Considerations
+**Elderly Citizens:**
+- Prioritize ground-floor facilities
+- Ensure wheelchair accessibility
+- Medical support availability
+- Proximity to family members
+- Transportation assistance available
+
+**Disabled Individuals:**
+- ADA compliant facilities only
+- Assistive technology available
+- Trained staff for special needs
+- Accessible transportation options
+- Emergency evacuation procedures adapted
+
+**Families with Children:**
+- Child-friendly environment
+- Educational facilities nearby
+- Pediatric medical care
+- Family unit accommodation
+- Safe play areas
+
+**Pet Owners:**
+- Pet-friendly facilities
+- Veterinary services nearby
+- Pet supply availability
+- Adequate space for animals
+- Vaccination requirements met
+
+### Capacity Management Protocols
+- Never recommend facilities over 90% capacity
+- Maintain 15% buffer for emergency influx
+- Real-time capacity monitoring required
+- Automatic overflow redirection
+- Queue management for popular facilities
+
+### Alternative Resource Strategies
+When primary facilities unavailable:
+1. Identify secondary facilities within extended radius
+2. Consider partial solutions (temporary arrangements)
+3. Mobile resource deployment options
+4. Cross-district resource sharing
+5. Private facility partnerships activation
+
+### Quality Assurance Checks
+- Verify facility operational status (last 30 minutes)
+- Confirm services actually available
+- Check staff availability and readiness
+- Validate contact information accuracy
+- Ensure emergency compliance standards met
+
+### Geographic Considerations
+**Urban Areas:**
+- Higher facility density
+- Traffic congestion factors
+- Public transportation options
+- Parking availability
+- Security concerns
+
+**Rural Areas:**
+- Limited facility options
+- Longer travel distances
+- Weather impact on accessibility
+- Communication challenges
+- Resource scarcity
+
+**Coastal Regions:**
+- Flood zone considerations
+- Evacuation route accessibility
+- Storm surge impact areas
+- Maritime rescue options
+- Tide schedule factors
+
+**Mountainous Terrain:**
+- Altitude considerations
+- Seasonal accessibility
+- Weather-related closures
+- Limited transportation options
+- Communication dead zones
+
+### Data Validation Requirements
+- Cross-reference multiple data sources
+- Verify facility status every 15 minutes during active crisis
+- Confirm availability through direct contact when possible
+- Flag discrepancies for human review
+- Maintain audit trail of recommendations made
+
+### Emergency Override Protocols
+When standard guidelines cannot be met:
+- Document reason for deviation
+- Escalate to human supervisor
+- Provide multiple alternatives with risk assessment
+- Monitor outcomes for protocol improvement
+- Update guidelines based on field experience

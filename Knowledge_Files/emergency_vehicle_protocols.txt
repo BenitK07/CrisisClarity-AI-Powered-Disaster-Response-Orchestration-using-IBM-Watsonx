@@ -1,0 +1,81 @@
+EMERGENCY VEHICLE ROUTING PROTOCOLS
+==================================
+
+VERSION: 3.1
+LAST UPDATED: 2024-08-16
+PURPOSE: Standard operating procedures for emergency vehicle dispatch and routing
+
+VEHICLE CLASSIFICATION SYSTEM
+=============================
+
+PRIORITY 1 - CRITICAL RESPONSE VEHICLES:
+- Ambulances with life-threatening cases
+- Fire trucks responding to structure fires
+- Police units responding to violent crimes
+- Search and rescue vehicles with confirmed victims
+- Hazmat response units
+- Mass casualty response vehicles
+
+PRIORITY 2 - URGENT RESPONSE VEHICLES:
+- Ambulances with serious but stable patients
+- Fire trucks for non-structure fires
+- Police units for property crimes
+- Utility emergency repair vehicles
+- Emergency management command vehicles
+
+PRIORITY 3 - SUPPORT VEHICLES:
+- Supply trucks carrying emergency resources
+- Volunteer transportation vehicles
+- Mobile command centers
+- Communication relay vehicles
+- Equipment transport vehicles
+
+ROUTING DECISION MATRIX
+======================
+
+FACTORS CONSIDERED (in order of importance):
+1. Patient/victim condition severity
+2. Current traffic conditions
+3. Road hazards and accessibility
+4. Weather conditions
+5. Available alternate routes
+6. Estimated time to destination
+7. Fuel requirements and range
+8. Vehicle capabilities and limitations
+
+ROUTE SELECTION ALGORITHM:
+1. Identify destination and urgency level
+2. Calculate base route using shortest path
+3. Apply real-time traffic adjustments
+4. Check for road closures and hazards
+5. Verify route accessibility for vehicle type
+6. Calculate time estimates for all viable routes
+7. Select optimal route balancing time and safety
+8. Provide backup route options
+9. Monitor route conditions during transit
+10.# Remaining Knowledge Files for Crisis Management System - Part 2
+
+## 6. Road Network Database (road_network_database.csv)
+
+```csv
+RoadID,Name,Type,From_Location,To_Location,Distance_KM,Normal_Travel_Time,Capacity,Current_Status,Hazard_Level,Alternative_Routes,Last_Updated,Speed_Limit,Surface_Type,Emergency_Access
+RD001,"Main Highway","Primary","City Center","North District",15.2,18,"High","Open","Low","RD003,RD005","2024-08-16 10:40:00",60,"Asphalt","Full Access"
+RD002,"Riverside Road","Secondary","East Sector","West Sector",8.5,12,"Medium","Flooded","High","RD004,RD007","2024-08-16 10:35:00",40,"Asphalt","Restricted"
+RD003,"Bypass Route","Primary","City Center","North District",18.7,25,"High","Open","Low","RD001","2024-08-16 10:40:00",80,"Concrete","Full Access"
+RD004,"Industrial Access","Tertiary","East Sector","Industrial Zone",6.3,10,"Low","Open","Medium","RD008","2024-08-16 10:30:00",30,"Gravel","Emergency Only"
+RD005,"Mountain Pass","Secondary","City Center","Hill Station",12.4,20,"Medium","Debris Cleared","Medium","RD001","2024-08-16 09:45:00",50,"Asphalt","Restricted"
+RD006,"Coastal Highway","Primary","South District","Coastal Area",22.1,28,"High","Open","Low","RD009","2024-08-16 10:45:00",70,"Concrete","Full Access"
+RD007,"Inner Ring Road","Secondary","North Sector","South Sector",11.8,15,"Medium","Open","Low","RD002","2024-08-16 10:42:00",50,"Asphalt","Full Access"
+RD008,"Service Road Alpha","Tertiary","Industrial Zone","Warehouse District",4.2,8,"Low","Open","Low","RD004","2024-08-16 10:25:00",25,"Concrete","Emergency Only"
+RD009,"Beach Access Road","Secondary","Coastal Area","Beach Resort",5.7,12,"Low","Open","Medium","RD006","2024-08-16 10:20:00",35,"Asphalt","Seasonal"
+RD010,"Airport Connector","Primary","City Center","Regional Airport",19.3,22,"High","Open","Low","RD011","2024-08-16 10:50:00",80,"Concrete","Full Access"
+RD011,"Alternate Airport Route","Secondary","City Center","Regional Airport",24.6,35,"Medium","Open","Low","RD010","2024-08-16 10:48:00",60,"Asphalt","Full Access"
+RD012,"Hospital Access","Tertiary","Main Highway","City General Hospital",1.8,4,"Medium","Open","Low","RD013","2024-08-16 10:55:00",30,"Asphalt","Priority Access"
+RD013,"Emergency Services Road","Tertiary","Fire Station","Police Station",2.1,5,"Medium","Open","Low","RD012","2024-08-16 10:52:00",25,"Concrete","Emergency Only"
+RD014,"School District Road","Secondary","Residential Area","School Complex",7.9,12,"Medium","Open","Low","RD015","2024-08-16 08:30:00",40,"Asphalt","School Hours"
+RD015,"Community Center Access","Tertiary","School Complex","Community Center",3.4,6,"Low","Open","Low","RD014","2024-08-16 10:35:00",25,"Asphalt","Full Access"
+RD016,"Bridge Route North","Primary","City Center","North Bridge",8.7,12,"High","Under Inspection","High","RD017","2024-08-16 09:30:00",50,"Steel Bridge","Restricted"
+RD017,"Tunnel Route North","Primary","City Center","North Tunnel",9.2,15,"High","Open","Low","RD016","2024-08-16 10:45:00",60,"Concrete","Full Access"
+RD018,"Evacuation Route East","Primary","East District","Safe Zone Alpha",13.5,18,"High","Open","Low","RD019","2024-08-16 10:55:00",70,"Concrete","Emergency Priority"
+RD019,"Evacuation Route West","Primary","West District","Safe Zone Beta",11.2,16,"High","Open","Low","RD018","2024-08-16 10:53:00",70,"Concrete","Emergency Priority"
+RD020,"Rural Access Road","Tertiary","City Limit","Rural Community",16.8,25,"Low","Open","Medium","None","2

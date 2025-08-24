@@ -1,0 +1,98 @@
+openapi: 3.0.3
+info:
+  title: route_planning_tools
+  version: 1.0.0
+servers:
+  - url: https://route-planner.emergency-systems.com/v1
+paths:
+  /calculate_optimal_route:
+    post:
+      summary: Calculate optimal emergency route
+      operationId: calculate_emergency_route
+      description: Computes best route considering emergency vehicle priority and current conditions
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                start_location:
+                  type: string
+                end_location:
+                  type: string
+                vehicle_type:
+                  type: string
+                  enum: [ambulance, fire_truck, police, rescue_team, supply_truck, evacuation_bus]
+                priority_level:
+                  type: string
+                  enum: [critical, high, medium, low]
+                avoid_conditions:
+                  type: array
+                  items:
+                    type: string
+                    enum: [flooding, debris, traffic, damaged_roads, unsafe_areas]
+                max_travel_time:
+                  type: integer
+                  description: Maximum acceptable travel time in minutes
+      responses:
+        "200":
+          description: Optimal route with alternatives
+          
+  /get_evacuation_routes:
+    get:
+      summary: Get evacuation route recommendations
+      operationId: get_evacuation_routes
+      description: Provides multiple evacuation route options for specific areas
+      parameters:
+        - name: evacuation_zone
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: destination_type
+          in: query
+          schema:
+            type: string
+            enum: [shelter, safe_zone, hospital, evacuation_center]
+        - name: transportation_mode
+          in: query
+          schema:
+            type: string
+            enum: [walking, vehicle, public_transport, emergency_transport]
+        - name: population_size
+          in: query
+          schema:
+            type: integer
+            description: Number of people to evacuate
+      responses:
+        "200":
+          description: Evacuation route recommendations
+          
+  /check_route_safety:
+    post:
+      summary: Check route safety status
+      operationId: check_route_safety
+      description: Validates route safety and identifies potential hazards
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                route_coordinates:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      latitude:
+                        type: number
+                      longitude:
+                        type: number
+                check_real_time:
+                  type: boolean
+                  default: true
+      responses:
+        "200":
+          description: Route safety assessment

@@ -1,0 +1,81 @@
+openapi: 3.0.3
+info:
+  title: resource_finder_tools
+  version: 1.0.0
+servers:
+  - url: https://resource-api.emergency-systems.com/v1
+paths:
+  /find_hospitals:
+    get:
+      summary: Find nearby hospitals
+      operationId: find_nearby_hospitals
+      description: Locates hospitals within specified radius with capacity and service info
+      parameters:
+        - name: latitude
+          in: query
+          required: true
+          schema:
+            type: number
+        - name: longitude
+          in: query
+          required: true
+          schema:
+            type: number
+        - name: radius_km
+          in: query
+          schema:
+            type: number
+            default: 10
+        - name: service_type
+          in: query
+          schema:
+            type: string
+            enum: [general, emergency, pediatric, trauma, cardiac]
+      responses:
+        "200":
+          description: List of nearby hospitals
+          
+  /find_shelters:
+    get:
+      summary: Find available shelters
+      operationId: find_available_shelters
+      description: Locates emergency shelters with current capacity information
+      parameters:
+        - name: location
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: capacity_needed
+          in: query
+          schema:
+            type: integer
+        - name: special_needs
+          in: query
+          schema:
+            type: string
+            enum: [elderly, disabled, families, pets]
+      responses:
+        "200":
+          description: Available shelters list
+          
+  /check_facility_status:
+    get:
+      summary: Check facility operational status
+      operationId: check_facility_status
+      description: Returns current operational status and capacity of specific facility
+      parameters:
+        - name: facility_id
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: facility_type
+          in: query
+          required: true
+          schema:
+            type: string
+            enum: [hospital, shelter, clinic, evacuation_center]
+      responses:
+        "200":
+          description: Facility status information

@@ -1,0 +1,77 @@
+openapi: 3.0.3
+info:
+  title: relief_information_tools
+  version: 1.0.0
+servers:
+  - url: https://relief-info.emergency-systems.com/v1
+paths:
+  /get_safety_instructions:
+    get:
+      summary: Get disaster-specific safety instructions
+      operationId: get_safety_instructions
+      description: Retrieves safety guidelines based on disaster type and current conditions
+      parameters:
+        - name: disaster_type
+          in: query
+          required: true
+          schema:
+            type: string
+            enum: [flood, earthquake, cyclone, fire, health_emergency, general]
+        - name: location_type
+          in: query
+          schema:
+            type: string
+            enum: [urban, rural, coastal, mountainous]
+        - name: urgency_level
+          in: query
+          schema:
+            type: string
+            enum: [low, medium, high, critical]
+      responses:
+        "200":
+          description: Safety instructions and guidelines
+          
+  /get_evacuation_procedures:
+    get:
+      summary: Get evacuation procedures
+      operationId: get_evacuation_procedures
+      description: Provides step-by-step evacuation guidance for specific areas and situations
+      parameters:
+        - name: area_code
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: evacuation_type
+          in: query
+          schema:
+            type: string
+            enum: [immediate, planned, shelter_in_place, partial]
+        - name: transport_available
+          in: query
+          schema:
+            type: boolean
+      responses:
+        "200":
+          description: Detailed evacuation procedures
+          
+  /get_first_aid_guidance:
+    get:
+      summary: Get first aid instructions
+      operationId: get_first_aid_guidance
+      description: Provides immediate first aid guidance for emergency medical situations
+      parameters:
+        - name: condition
+          in: query
+          required: true
+          schema:
+            type: string
+            enum: [bleeding, fracture, burns, choking, unconscious, chest_pain, breathing_difficulty]
+        - name: severity
+          in: query
+          schema:
+            type: string
+            enum: [minor, moderate, severe, life_threatening]
+      responses:
+        "200":
+          description: First aid instructions

@@ -1,0 +1,76 @@
+openapi: 3.0.3
+info:
+  title: live_data_tools
+  version: 1.0.0
+servers:
+  - url: https://live-data.emergency-systems.com/v1
+paths:
+  /get_weather_data:
+    get:
+      summary: Get current weather conditions
+      operationId: get_current_weather
+      description: Retrieves real-time weather data including precipitation, wind, and alerts
+      parameters:
+        - name: location
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: data_type
+          in: query
+          schema:
+            type: string
+            enum: [current, forecast, alerts, historical]
+        - name: time_range_hours
+          in: query
+          schema:
+            type: integer
+            default: 24
+      responses:
+        "200":
+          description: Weather data and conditions
+          
+  /get_flood_levels:
+    get:
+      summary: Get flood monitoring data
+      operationId: get_flood_levels
+      description: Retrieves current water levels and flood status for monitored areas
+      parameters:
+        - name: region_id
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: include_forecast
+          in: query
+          schema:
+            type: boolean
+            default: true
+      responses:
+        "200":
+          description: Flood level data and predictions
+          
+  /get_traffic_status:
+    get:
+      summary: Get traffic and road conditions
+      operationId: get_traffic_status
+      description: Provides current traffic conditions and road accessibility information
+      parameters:
+        - name: route_start
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: route_end
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: include_alternatives
+          in: query
+          schema:
+            type: boolean
+            default: true
+      responses:
+        "200":
+          description: Traffic conditions and route status

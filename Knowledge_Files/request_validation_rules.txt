@@ -1,0 +1,179 @@
+REQUEST VALIDATION RULES FOR CRISIS MANAGEMENT SYSTEM
+====================================================
+
+VERSION: 2.1
+LAST UPDATED: 2024-08-16
+PURPOSE: Ensure accurate and complete data collection from citizens
+
+MANDATORY FIELDS BY REQUEST TYPE
+================================
+
+FOOD_REQUEST:
+- Location (specific address or recognizable landmark)
+- Number of people requiring assistance
+- Contact information (phone number minimum)
+- Urgency level (immediate, within hours, within day)
+- Special dietary requirements (if applicable)
+- Age groups (infants, children, adults, elderly)
+
+MEDICAL_REQUEST:
+- Exact location with access instructions
+- Number of patients
+- Nature of medical condition/injury
+- Patient age and gender
+- Consciousness level of patients
+- Contact person on scene
+- Any medications currently being taken
+- Allergies or medical history (if known)
+
+SHELTER_REQUEST:
+- Current location of people needing shelter
+- Number of people (adults, children, elderly)
+- Special needs (wheelchair access, medical equipment)
+- Duration of shelter needed
+- Transportation requirements
+- Pet accommodation needs
+- Contact information
+
+EVACUATION_ALERT:
+- Affected area boundaries
+- Number of people potentially affected
+- Reason for evacuation (flood, fire, gas leak, etc.)
+- Recommended evacuation routes
+- Designated safe areas
+- Timeline for evacuation
+- Authority issuing evacuation order
+
+VOLUNTEER_REQUEST:
+- Skills needed or skills offered
+- Location where help is needed/available
+- Time commitment available
+- Contact information
+- Relevant experience or certifications
+- Transportation availability
+- Language capabilities
+
+VALIDATION CHECKS
+================
+
+LOCATION VALIDATION:
+- Must include specific address OR recognizable landmark
+- Cross-reference with known area maps
+- Verify accessibility for emergency vehicles
+- Check for active hazards in area
+- Confirm geographic coordinates if GPS available
+
+CONTACT VALIDATION:
+- Phone number format check (10 digits for local)
+- Verify contact person is at location or reachable
+- Secondary contact preferred
+- Language preference confirmation
+- Best times to reach contact
+
+QUANTITY VALIDATION:
+- Numbers must be realistic and specific
+- Cross-check quantity with location capacity
+- Verify if count includes requestor
+- Separate counts for different age groups
+- Maximum limits: Food (500 people), Shelter (200 people), Medical (50 people)
+
+URGENCY VALIDATION:
+- Critical: Life-threatening, immediate response required
+- High: Serious situation, response within 1 hour
+- Medium: Important but manageable, response within 4 hours
+- Low: Can wait, response within 24 hours
+
+CONSISTENCY CHECKS:
+- Location matches quantity needs
+- Urgency matches described situation
+- Resources requested match stated need
+- Contact information matches location
+
+DATA QUALITY REQUIREMENTS
+=========================
+
+MINIMUM ACCEPTABLE DATA:
+- Request type clearly identifiable
+- Location sufficient for responder navigation
+- Contact method working and reachable
+- Quantity/scope reasonably estimated
+- Urgency level appropriate to situation
+
+ENHANCED DATA (PREFERRED):
+- Multiple contact methods
+- Detailed location with landmarks
+- Specific resource requirements
+- Access instructions for responders
+- Current situation status
+- Any hazards or obstacles
+
+REJECTION CRITERIA
+==================
+
+AUTOMATICALLY REJECT IF:
+- No location information provided
+- No contact information provided
+- Request type cannot be determined
+- Information appears false or contradictory
+- Duplicate of recent request (within 30 minutes)
+
+FLAG FOR HUMAN REVIEW IF:
+- Unusually large quantities requested
+- Multiple urgent requests from same area
+- Request involves potential criminal activity
+- Citizen appears distressed or confused
+- Language barriers prevent clear communication
+
+SPECIAL POPULATION VALIDATIONS
+==============================
+
+CHILDREN (Under 18):
+- Adult guardian information required
+- School or childcare facility involvement
+- Special dietary or medical needs
+- Appropriate supervision arrangements
+
+ELDERLY (65+):
+- Medical condition information
+- Mobility assistance requirements
+- Medication needs
+- Emergency contact (family member)
+- Special dietary requirements
+
+DISABLED INDIVIDUALS:
+- Accessibility requirements
+- Assistive device needs
+- Caregiver contact information
+- Medical equipment power requirements
+- Communication accommodation needs
+
+ERROR HANDLING PROCEDURES
+=========================
+
+MISSING CRITICAL INFORMATION:
+1. Ask specific follow-up questions
+2. Explain why information is needed
+3. Provide examples if citizen confused
+4. Offer alternative ways to provide info
+5. Escalate to human if still incomplete
+
+CONTRADICTORY INFORMATION:
+1. Politely point out inconsistency
+2. Ask for clarification
+3. Confirm corrected information
+4. Document both original and corrected data
+5. Flag for quality review
+
+UNREALISTIC REQUESTS:
+1. Verify understanding of need
+2. Explore alternatives if request too large
+3. Break large requests into manageable parts
+4. Coordinate with multiple agencies if needed
+5. Escalate to operations manager
+
+COMMUNICATION DIFFICULTIES:
+1. Slow down speech and use simple words
+2. Repeat key questions
+3. Ask for confirmation of understanding
+4. Offer translator services
+5. Use visual confirmation if possible (SMS, etc.)

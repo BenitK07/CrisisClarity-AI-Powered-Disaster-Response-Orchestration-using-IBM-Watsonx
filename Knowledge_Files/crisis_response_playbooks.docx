@@ -1,0 +1,289 @@
+# Crisis Response Playbooks
+
+## Table of Contents
+1. [Flood Response Procedures](#flood-response-procedures)
+2. [Earthquake Response Procedures](#earthquake-response-procedures)
+3. [Cyclone Response Procedures](#cyclone-response-procedures)
+4. [Health Emergency Procedures](#health-emergency-procedures)
+5. [Fire Emergency Procedures](#fire-emergency-procedures)
+6. [Resource Allocation Guidelines](#resource-allocation-guidelines)
+7. [Inter-Agency Coordination](#inter-agency-coordination)
+
+---
+
+## Flood Response Procedures
+
+### Pre-Flood (Warning Phase)
+**Timeline: 24-48 hours before expected flooding**
+
+**Immediate Actions:**
+1. **Weather Monitoring**: Activate continuous monitoring of rainfall and river levels
+2. **Alert Systems**: Issue pre-flood warnings to vulnerable areas
+3. **Resource Preparation**: Pre-position rescue boats, emergency supplies, medical teams
+4. **Evacuation Planning**: Prepare evacuation routes and shelter capacities
+5. **Communication Setup**: Test all emergency communication systems
+
+**Decision Matrix for Evacuation Orders:**
+- **River Level > 85% capacity**: Issue evacuation advisory
+- **River Level > 95% capacity**: Mandatory evacuation order
+- **Rainfall > 100mm/24hr + River > 80%**: Immediate evacuation
+
+### During Flood (Active Response)
+**Priority Order:**
+1. **Life Safety**: Search and rescue operations
+2. **Medical Emergencies**: Triage and medical evacuation
+3. **Essential Services**: Maintain power, water, communication
+4. **Resource Distribution**: Food, water, shelter assignments
+5. **Transportation**: Emergency route management
+
+**Resource Allocation Formula:**
+- **Search & Rescue Teams**: 1 team per 1000 affected population
+- **Medical Teams**: 1 medical team per 500 affected population
+- **Food Supplies**: 3 meals/person/day + 3-day buffer
+- **Water**: 15 liters/person/day (drinking + hygiene)
+- **Shelter Space**: 3.5 sq meters per person minimum
+
+### Post-Flood (Recovery Phase)
+**Immediate (0-72 hours):**
+- Damage assessment and safety evaluation
+- Restore critical infrastructure
+- Continue essential services
+- Begin cleanup operations
+
+**Short-term (3-30 days):**
+- Infrastructure repair
+- Economic support programs
+- Temporary housing arrangements
+- Health monitoring for waterborne diseases
+
+---
+
+## Earthquake Response Procedures
+
+### Immediate Response (0-24 hours)
+
+**Search and Rescue Protocol:**
+1. **Initial Assessment**: Rapid damage assessment within 2 hours
+2. **Triage Centers**: Establish medical triage at safe locations
+3. **Structural Safety**: Mark unsafe buildings with international symbols
+4. **Communication**: Establish emergency communication networks
+5. **Resource Mobilization**: Deploy heavy rescue equipment
+
+**Building Safety Assessment Codes:**
+- **Green**: Safe to occupy
+- **Yellow**: Limited entry for essential items only
+- **Red**: Unsafe, do not enter
+
+**Medical Response Priorities:**
+1. **Immediate (Red Tags)**: Life-threatening injuries requiring immediate attention
+2. **Delayed (Yellow Tags)**: Serious but not immediately life-threatening
+3. **Minor (Green Tags)**: Walking wounded, minor injuries
+4. **Deceased (Black Tags)**: No signs of life
+
+### Extended Response (24-72 hours)
+
+**Shelter Management:**
+- **Capacity Planning**: 40 sq ft per person in emergency shelters
+- **Special Needs**: Separate areas for elderly, disabled, families with infants
+- **Security**: 24-hour security at all shelter locations
+- **Sanitation**: 1 toilet per 20 people, handwashing stations every 50 feet
+
+**Supply Requirements per 1000 People:**
+- **Food**: 9,000 meals (3 days × 3 meals × 1000 people)
+- **Water**: 45,000 liters (15L × 3 days × 1000 people)
+- **Medical Supplies**: 50 emergency medical kits
+- **Blankets**: 1,200 blankets (20% buffer)
+- **Tarps/Tents**: 250 family-sized units
+
+---
+
+## Cyclone Response Procedures
+
+### Pre-Cyclone (72 hours before landfall)
+
+**Evacuation Zones:**
+- **Zone A (Coastal)**: Mandatory evacuation 48 hours before
+- **Zone B (Low-lying)**: Mandatory evacuation 36 hours before
+- **Zone C (Inland vulnerable)**: Evacuation advisory 24 hours before
+
+**Shelter Preparation:**
+1. **Structural Inspection**: All shelters inspected 72 hours prior
+2. **Supply Stocking**: 5-day supply minimum per expected occupancy
+3. **Generator Testing**: Backup power systems tested and fueled
+4. **Communication Setup**: Satellite communication systems activated
+
+### During Cyclone (Active Storm)
+
+**Shelter Management Protocols:**
+- **No Entry/Exit**: Absolute restriction during wind speeds >74 mph
+- **Communication**: Hourly updates to emergency management
+- **Medical Support**: Medical personnel at shelters >200 people
+- **Psychological Support**: Trained counselors for trauma management
+
+**Wind Speed Response Thresholds:**
+- **39-73 mph**: Tropical Storm - Continue preparations
+- **74-95 mph**: Category 1 Hurricane - Complete evacuations
+- **96-110 mph**: Category 2 Hurricane - Shelter in place
+- **111+ mph**: Category 3+ Hurricane - Emergency response suspended
+
+---
+
+## Health Emergency Procedures
+
+### Infectious Disease Outbreak
+
+**Containment Protocol:**
+1. **Case Identification**: Rapid diagnostic testing within 4 hours
+2. **Contact Tracing**: Identify all contacts within 24 hours
+3. **Quarantine**: Establish isolation facilities
+4. **Medical Treatment**: Deploy mobile medical units
+5. **Public Information**: Coordinated public health messaging
+
+**Isolation Facility Requirements:**
+- **Space**: Private rooms or 6-foot spacing in shared spaces
+- **Ventilation**: Negative pressure rooms for airborne diseases
+- **Staffing**: 1 medical professional per 20 patients
+- **Supplies**: 14-day supply of PPE, medications, food
+
+### Mass Casualty Events
+
+**Triage System:**
+- **T1 (Red)**: Immediate life-threatening conditions
+- **T2 (Yellow)**: Urgent but not immediately life-threatening
+- **T3 (Green)**: Delayed treatment acceptable
+- **T4 (Blue)**: Expectant care (comfort measures)
+- **T5 (Black)**: Deceased
+
+**Hospital Surge Capacity:**
+- **Level 1**: 20% increase (internal adjustments)
+- **Level 2**: 50% increase (cancel electives)
+- **Level 3**: 100% increase (alternative care sites)
+- **Level 4**: 200%+ increase (crisis standards)
+
+---
+
+## Resource Allocation Guidelines
+
+### Priority Matrix for Resource Distribution
+
+**Critical Priority (Immediate Response Required):**
+- Life-threatening medical emergencies
+- Search and rescue operations
+- Structural collapse with trapped persons
+- Hazardous material incidents
+
+**High Priority (Response within 4 hours):**
+- Medical emergencies (non-life threatening)
+- Shelter requests for vulnerable populations
+- Food/water for large groups (>50 people)
+- Infrastructure repairs affecting safety
+
+**Medium Priority (Response within 12 hours):**
+- Individual/family shelter requests
+- Food/water for small groups (<50 people)
+- Non-emergency medical needs
+- Community support services
+
+**Low Priority (Response within 24 hours):**
+- Property damage assessment
+- Insurance-related documentation
+- Non-essential supply requests
+- General information queries
+
+### Resource Calculation Formulas
+
+**Food Distribution:**
+- **Adults**: 2,100 calories/day (3 meals)
+- **Children (2-12)**: 1,500 calories/day
+- **Infants (<2)**: Special formula/baby food
+- **Buffer Stock**: 25% additional for waste/spoilage
+
+**Water Distribution:**
+- **Drinking**: 2-3 liters/person/day
+- **Cooking**: 3-5 liters/person/day
+- **Hygiene**: 10-15 liters/person/day
+- **Total Standard**: 15-20 liters/person/day
+
+**Shelter Capacity:**
+- **Emergency**: 3.5 sq meters/person minimum
+- **Transitional**: 5.5 sq meters/person
+- **Accessibility**: 5% of capacity reserved for disabled access
+- **Family Units**: Priority for keeping families together
+
+---
+
+## Inter-Agency Coordination
+
+### Command Structure
+
+**Incident Command System (ICS):**
+1. **Incident Commander**: Overall authority and responsibility
+2. **Operations Section**: Tactical response activities
+3. **Planning Section**: Resource tracking and situation analysis
+4. **Logistics Section**: Supply and support services
+5. **Finance Section**: Cost tracking and financial administration
+
+### Communication Protocols
+
+**Reporting Schedule:**
+- **Situation Reports**: Every 4 hours during active response
+- **Resource Status**: Every 2 hours for critical resources
+- **Weather Updates**: Every hour during severe weather
+- **Medical Updates**: Immediate for mass casualty events
+
+**Information Sharing Guidelines:**
+- **Public Information**: Coordinated through single spokesperson
+- **Media Relations**: Scheduled briefings every 6 hours
+- **Social Media**: Official accounts only, verified information
+- **Community Alerts**: Multi-language, multiple channels
+
+### Partner Agency Contacts
+
+**Primary Response Agencies:**
+- **Emergency Management**: 24/7 Emergency Operations Center
+- **Fire Department**: Rescue operations, hazmat response
+- **Police Department**: Law enforcement, traffic control, security
+- **Medical Services**: EMS, hospitals, public health
+- **Public Works**: Infrastructure, utilities, debris removal
+
+**Support Agencies:**
+- **Red Cross**: Shelter management, volunteer coordination
+- **Salvation Army**: Food services, spiritual care
+- **Local NGOs**: Community outreach, special populations
+- **Faith-Based Organizations**: Shelter, food, counseling services
+- **Volunteer Organizations**: Disaster response teams
+
+### Mutual Aid Agreements
+
+**Resource Sharing Protocols:**
+- **Request Process**: Formal request through emergency management
+- **Cost Sharing**: Requesting agency pays all costs
+- **Liability**: Covered under mutual aid agreements
+- **Personnel**: Maintain home agency authority and benefits
+- **Equipment**: Documented transfer and return procedures
+
+**Activation Thresholds:**
+- **Local Declaration**: Mayor/County Executive emergency declaration
+- **State Assistance**: Governor's emergency declaration
+- **Federal Assistance**: Presidential disaster declaration
+- **International Aid**: Federal government coordination only
+
+---
+
+## Emergency Contact Quick Reference
+
+### 24/7 Emergency Numbers
+- **Fire/Police/Medical**: 911
+- **Emergency Management**: [LOCAL_EMERGENCY_NUMBER]
+- **Poison Control**: 1-800-222-1222
+- **Red Cross**: [LOCAL_RED_CROSS]
+- **Utilities Emergency**: [UTILITY_EMERGENCY_NUMBERS]
+
+### Decision Authority Matrix
+- **Evacuation Orders**: Mayor, Emergency Manager, Police Chief
+- **Shelter Opening**: Emergency Manager, Red Cross Director
+- **Resource Allocation**: Incident Commander, Emergency Manager
+- **Public Information**: Public Information Officer, Emergency Manager
+- **Mutual Aid Requests**: Emergency Manager, Incident Commander
+
+This playbook serves as the foundational guide for all crisis response operations and should be reviewed and updated annually or after each major incident.
